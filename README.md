@@ -51,6 +51,22 @@ npx skills@latest add dimkol-dm/pepper
 
 Pick one agent with `-a <agent>` (`claude-code`, `opencode`, `codex`, `cursor`, …).
 
+### Via Claude Code plugin
+
+Pepper is also packaged as a [Claude Code plugin](https://code.claude.com/docs/en/plugins/overview), bundled in this repo's `.claude-plugin/marketplace.json`. Install it in one step (Claude Code 2.1.275+):
+
+```
+/plugin install pepper --marketplace dimkol-dm/pepper
+```
+
+or from the shell:
+
+```bash
+claude plugin install pepper --marketplace dimkol-dm/pepper
+```
+
+The plugin adds the `pepper` skill — it auto-loads by description match, and you can run it directly as `/pepper:pepper <target> <base> <level> <density>` (plugin prefix + skill name). Version is pinned to `1.0.0`, so you get updates when it changes.
+
 ### Manual
 
 Clone anywhere, symlink the skill directory (not the repo root, so `references/` comes along):

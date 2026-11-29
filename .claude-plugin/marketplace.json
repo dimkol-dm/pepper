@@ -1,0 +1,14 @@
+{
+  "name": "dimkol-dm-pepper",
+  "description": "The Pepper agent skill, packaged as a Claude Code plugin",
+  "owner": {
+    "name": "Dmitrii Kolesnikov"
+  },
+  "plugins": [
+    {
+      "name": "pepper",
+      "source": "./plugins/pepper",
+      "description": "Pepper your agent's replies with the language you're learning"
+    }
+  ]
+}

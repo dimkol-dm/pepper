@@ -1,0 +1,14 @@
+{
+  "name": "pepper",
+  "displayName": "Pepper",
+  "version": "1.0.0",
+  "description": "Pepper your agent's replies with the language you're learning — immersion, not translation.",
+  "author": {
+    "name": "Dmitrii Kolesnikov",
+    "url": "https://github.com/dimkol-dm"
+  },
+  "homepage": "https://github.com/dimkol-dm/pepper",
+  "repository": "https://github.com/dimkol-dm/pepper",
+  "license": "MIT",
+  "keywords": ["language-learning", "immersion", "skills"]
+}
