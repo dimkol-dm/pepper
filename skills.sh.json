@@ -1,0 +1,11 @@
+{
+  "$schema": "https://skills.sh/schemas/skills.sh.schema.json",
+  "notGrouped": "bottom",
+  "groupings": [
+    {
+      "title": "Language learning",
+      "description": "Pepper your agent's replies with the language you're learning.",
+      "skills": ["pepper"]
+    }
+  ]
+}
