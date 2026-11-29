@@ -5,7 +5,7 @@
 <p align="center"><b>Pepper your agent's replies with the language you're learning</b></p>
 
 <p align="center">
-  <a href="https://github.com/dimkol-dm/pepper"><img src="https://skills.sh/b/dimkol-dm/pepper" alt="skills.sh"></a>
+  <a href="https://skills.sh/dimkol-dm/pepper"><img src="https://skills.sh/b/dimkol-dm/pepper" alt="skills.sh"></a>
   <a href="https://github.com/dimkol-dm/pepper/actions/workflows/validate.yml"><img src="https://github.com/dimkol-dm/pepper/actions/workflows/validate.yml/badge.svg" alt="Validate"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-yellow.svg" alt="License: MIT"></a>
 </p>
