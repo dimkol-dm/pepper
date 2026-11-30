@@ -10,6 +10,9 @@ description: >
   to target en, base auto, level b2, density medium; overridable per session.
 argument-hint: "[<target>] [<base>] [<level>] [<density>] | off"
 license: MIT
+compatibility: >
+  Works with any agent that reads the SKILL.md standard. No API keys, network
+  access, or bundled scripts required — only Reverso Context links are generated.
 ---
 
 # Pepper
